@@ -1,0 +1,125 @@
+.meme {
+  /*make container to position the elements*/
+  position: relative;
+  width: 600px;
+  margin-bottom: 20px;
+  display: inline-block;
+  overflow: hidden; /* Ensures doesn't flow outside if not absolutely positioned */
+}
+
+.meme .picture {
+  width: 100%;
+  /* forces the image to fill 100% of the parent */
+  height: auto;
+  /* prevents image distortion */
+  display: block;
+  /* removes any excess space */
+}
+
+.meme .top-text,
+.meme .bottom-text {
+  position: absolute;
+  /* Allows the text to be placed over the image using top and bottom coordinates. */
+  color: white;
+  font-size: 2em;
+  font-weight: 900;
+  text-align: center;
+  padding: 10px 5px;
+  width: 100%;
+  text-shadow: 1px 1px 5px black;
+}
+
+.meme .top-text {
+  top: 0;
+  left: 0;
+}
+
+.meme .bottom-text {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.meme .remove-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  padding: 5px 5px;
+  background-color: red;
+  color: white;
+  cursor: pointer; /*shows that it is clickable*/
+  z-index: 999; /* put button on top of stack, button did not work without this
+  this number is ridiculous because doesn't really matter as long as the index is set greater than the other elements */
+}
+
+/* put the new created memes in a wrap around row */
+/* #results {
+  /* display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /*a little space between the memes */
+/* there was an issue in testing with generating multiple memes here */
+#results {
+  display: block;
+  text-align: center;
+  margin: 20px 0;
+}
+
+body {
+  background: lightpink;
+  margin: 0;
+  padding: 20px;
+}
+
+#memeForm {
+  /* centers the form on the page */
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  padding: 30px; /* increased padding */
+  background-color: white;
+  border-radius: 12px; /* smoother corners */
+}
+
+#h1 {
+  text-align: center;
+  font-size: 75px;
+  background-color: #c629d4;
+  color: white;
+  padding: 10px;
+}
+#memeForm label {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#memeForm input[type="text"] {
+  /* styling text inside input slots */
+  padding: 12px;
+  border: 1px solid white;
+  font-size: 15px;
+  font-style: italic;
+  width: 100%;
+}
+
+#memeForm input[type="text"]:focus {
+  border-color: #c629d4; /* Highlight input with accent color on focus */
+  outline: none;
+}
+
+#memeForm input[type="submit"] {
+  /* Gradient background*/
+  background: linear-gradient(90deg, #c629d4 0%, #574fa0 100%);
+  color: white; /* font color */
+  padding: 15px 25px;
+  border-radius: 50px; /* Highly rounded, 'pill' shape */
+  cursor: pointer;
+  /* make it look clickable */
+  font-size: 20px;
+  font-weight: bold;
+
+  transition: all 1s ease;
+}
+
+#memeForm input[type="submit"]:hover {
+  /* Shift the gradient slightly on hover */
+  background: linear-gradient(90deg, #574fa0 0%, #c629d4 100%);
+}
