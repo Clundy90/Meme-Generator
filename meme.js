@@ -42,6 +42,16 @@ function makeMeme(imageUrl, topText, bottomText) {
   return newMeme;
 }
 
+// const myImageURL = document.getElementById("imageUrl")
+// myImageURL.addEventListener("change, funtion(e) {
+// const submitButton = document.getElementById(submitButton);
+// if (!target)
+// )
+
+// if(!imageUrl.Url.startsWith("https://") || !imageUrl.startsWith("http://")) {
+//   const submitButton = document.getElementById()
+// }
+
 function formSubmission(event) {
   event.preventDefault(); //prevent default behavior of form of reloading the page
   //define the inputs

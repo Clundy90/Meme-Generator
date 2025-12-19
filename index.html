@@ -13,20 +13,20 @@
 <form action="" id="memeForm">
     <div>
         <label for="imageUrl"> Image URL:
-           <input type="text" placeholder="Image location/URL here" id="imageUrl"></label>
+           <input required type="url" placeholder="Image location/URL here" id="imageUrl"></label>
     </div>
     
     <div>
         <label for="topText"> Top Text:
-           <input type="text" placeholder="Put The text you want on top here" id="topText"></label>
+           <input minlength="3" required type="text" placeholder="Put The text you want on top here" id="topText"></label>
     </div>
     
     <div>
         <label for="bottomText"> Bottom Text:
-           <input type="text" placeholder = "Put the text you want on bottom here "id="bottomText"></label>
+           <input minlength="3" required type="text" placeholder = "Put the text you want on bottom here "id="bottomText"></label>
         
     </div>
-    <input type="Submit" value="Add Meme">
+    <input id = "submitButton" type="Submit" value="Add Meme">
 </form>
 
     <section id="results"></section>
